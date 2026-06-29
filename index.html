@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Email Builder</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <span class="badge">📧 Email Tool</span>
+        <h1>HTML Email Builder</h1>
+        <p>Create responsive HTML email templates with live preview and export feature.</p>
+    </div>
+
+    <div class="grid">
+
+        <!-- LEFT PANEL -->
+        <div class="card">
+
+            <div class="field">
+                <label>Email Title</label>
+                <input type="text" id="title" placeholder="Enter email title">
+            </div>
+
+            <div class="field">
+                <label>Email Message</label>
+                <textarea id="message" placeholder="Write your email content"></textarea>
+            </div>
+
+            <div class="field">
+                <label>Button Text</label>
+                <input type="text" id="btnText" placeholder="Call to action text">
+            </div>
+
+            <div class="field">
+                <label>Button Color</label>
+                <input type="color" id="btnColor" value="#2563eb">
+            </div>
+
+            <button id="generateBtn">Generate Email</button>
+            <button id="exportBtn">Export HTML</button>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="card preview">
+
+            <div class="email-box">
+
+                <h2 id="previewTitle">Your Email Title</h2>
+
+                <p id="previewMessage">
+                    Your email content will appear here...
+                </p>
+
+                <a href="#" id="previewBtn" class="btn">
+                    Click Here
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
